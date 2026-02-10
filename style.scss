@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color: rgba(149, 180, 149, 0.741);
+    color: whitesmoke;
+    display: grid;
+    grid-template-columns: 20% 1fr 1fr 20%;
+    grid-template-rows: 1fr 1fr;
+    padding: 10px;
+    gap: 10px;
+
+    grid-template-areas: "top-left center center top-right"
+                         "top-left left-center right-center bottom-right";
+    
+    .grid{
+        border-radius: 50px;
+    }
+}
+
+#box{
+    font-size: 1rem;
+    height: 80px;
+    width: 100%;
+    background-color: rgba(149, 180, 149, 0.741);
+    text-align: center;
+    padding: 20px;
+}
+#top-left{
+    grid-area: top-left;
+    background-color: aquamarine;
+    background-image: url(https://i.pinimg.com/1200x/ba/a3/6c/baa36cd9ecf7f54fad21095c8cbe1cd8.jpg);
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+}
+
+#center{
+    grid-area: center;
+    background-color: cadetblue;
+    background-image: url(https://i.pinimg.com/1200x/28/31/64/28316494c75a6045d3df671ea77aaa8e.jpg);
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+}
+#top-right{
+    grid-area: top-right;
+    background-color: bisque;
+    background-image: url(https://i.pinimg.com/736x/ad/7b/8f/ad7b8f8d74208eaaf8879212b1dab707.jpg);
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+}
+#bottom-right{
+    grid-area: bottom-right;
+    background-color: brown;
+    background-image: url(https://i.pinimg.com/1200x/6e/b7/75/6eb7756f37de36e75d241ec034fdf827.jpg);
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+}
+#left-center{
+    grid-area: left-center;
+    background-color: chocolate;
+    background-image: url(https://i.pinimg.com/736x/ae/21/f9/ae21f90d2d9471f8d345edfbe03e4ee2.jpg);
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+}
+#right-center{
+    grid-area: right-center;
+    background-color: chocolate;
+    background-image: url(https://i.pinimg.com/1200x/fd/33/71/fd3371c7ff9645ea4ffa7a2019cb222e.jpg);
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+}
